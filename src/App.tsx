@@ -9,7 +9,6 @@ import { Hero } from './components/Hero'
 import { Reviews } from './components/Reviews'
 import { ServicesStrip } from './components/ServicesStrip'
 import { Treatments } from './components/Treatments'
-import { WhatsAppFloat } from './components/WhatsAppFloat'
 
 export default function App() {
   return (
@@ -34,7 +33,6 @@ export default function App() {
         <FinalCTA />
       </main>
       <Footer />
-      <WhatsAppFloat />
     </>
   )
 }
