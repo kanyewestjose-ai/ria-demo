@@ -61,7 +61,7 @@ const treatments: Treatment[] = [
     details: ['Aparelho fixo', 'Aparelho ortopédico', 'Aparelho invisível'],
     media: (
       <Photo
-        src="05-ortodontia-card.jpg"
+        src="05-ortodontia-card.webp"
         alt="Dra. Rafaela Farias sorrindo e segurando ligaduras coloridas de aparelho ortodôntico"
         position="50% 20%"
       />
@@ -73,7 +73,7 @@ const treatments: Treatment[] = [
     details: ['Harmonização Orofacial', 'Botox'],
     media: (
       <Photo
-        src="06-harmonizacao-card.jpg"
+        src="06-harmonizacao-card.webp"
         alt="Fotografia em perfil de rosto e lábios, ilustrando o cuidado em harmonização orofacial"
         position="50% 55%"
       />
@@ -84,7 +84,7 @@ const treatments: Treatment[] = [
     description: 'Atendimento odontológico infantil com acolhimento, cuidado e atenção às necessidades de cada criança.',
     media: (
       <Photo
-        src="07-odontopediatria-card.jpg"
+        src="07-odontopediatria-card.webp"
         alt="Dra. Rafaela Farias sentada no chão de um estúdio claro, sorrindo"
         position="50% 18%"
       />
@@ -95,7 +95,7 @@ const treatments: Treatment[] = [
     description: 'Cuidados voltados à estética do sorriso, respeitando as características individuais.',
     media: (
       <Photo
-        src="08-clareamento.jpg"
+        src="08-clareamento.webp"
         alt="Dra. Rafaela Farias tomando café em uma caneca da RIA"
         position="50% 44%"
       />

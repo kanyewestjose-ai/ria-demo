@@ -58,7 +58,7 @@ export function Clinic() {
             />
             <div className="relative overflow-hidden rounded-[2.5rem] shadow-[0_40px_80px_-40px_rgba(47,74,58,0.6)]">
               <img
-                src={IMG('04-consultorio-recepcao.jpg')}
+                src={IMG('04-consultorio-recepcao.webp')}
                 alt="Recepção da RIA: banco verde com almofadas, quadro de uma árvore em tons de roxo e o logo RIA na parede, com o texto “O consultório onde você se sente em casa”"
                 width={1042}
                 height={1080}

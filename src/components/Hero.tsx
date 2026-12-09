@@ -83,7 +83,7 @@ export function Hero() {
             />
             <div className="relative aspect-[4/5] overflow-hidden rounded-t-[50%_40%] rounded-b-[2.5rem] bg-sage/30 shadow-[0_40px_80px_-40px_rgba(47,74,58,0.55)]">
               <img
-                src={IMG('02-dra-rafaela-consultorio.jpg')}
+                src={IMG('02-dra-rafaela-consultorio.webp')}
                 alt="Dra. Rafaela Farias sorrindo, de jaleco, na recepção da RIA Odontologia Integrada, com o logo da clínica na parede ao fundo"
                 width={1080}
                 height={1440}
@@ -111,7 +111,7 @@ export function Hero() {
               className="absolute -bottom-6 left-1/2 flex w-max -translate-x-1/2 items-center gap-3 rounded-full bg-white/90 py-2 pl-2 pr-5 shadow-[0_18px_40px_-18px_rgba(43,43,43,0.45)] backdrop-blur sm:-left-10 sm:translate-x-0 lg:-left-14"
             >
               <img
-                src={IMG('01-perfil.jpg')}
+                src={IMG('01-perfil.webp')}
                 alt=""
                 width={150}
                 height={150}

@@ -10,7 +10,7 @@ export function About() {
             <div aria-hidden="true" className="absolute -bottom-5 -left-5 h-3/4 w-3/4 rounded-[2.5rem] bg-sage/40" />
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] rounded-tr-[9rem] shadow-[0_30px_70px_-35px_rgba(47,74,58,0.6)]">
               <img
-                src={IMG('03-dra-rafaela-ensaio.jpg')}
+                src={IMG('03-dra-rafaela-ensaio.webp')}
                 alt="Retrato da Dra. Rafaela Farias sorrindo, de camisa branca, em ensaio fotográfico"
                 width={1019}
                 height={1080}
